@@ -1,0 +1,62 @@
+## Basic Example  
+
+The basic syntax for defining a Widget.Window is as follows:
+
+```python
+from PotatoWidgets import Widget
+
+MyFirstWindow = Widget.Window({
+    "at": {
+        "top": "20px",
+        "left": "20",
+        "right": 20},       # You can use any
+    "size": [0, "5%"],      # even %
+    "position": "left top right",
+})
+```  
+
+To create a dynamic variable, the Variable module is used. In the following example with the datetime module:
+
+```python
+from PotatoWidgets import Variable
+from datetime import datetime
+
+## Using a function directly
+clock = Variable.Poll(1000, datetime.now)
+
+## Alternatively, using a lambda function
+# clock = Variable.Poll(1000, lambda: datetime.now())
+
+## Or, in a formatted way
+# clock = Variable.Poll("1m", lambda: datetime.now().strftime("%I:%M %p"))
+
+
+```
+
+In this instance, `Variable.Poll` establishes a dynamic variable (`clock`) that updates every 1000 milliseconds, capturing the current time with `datetime.now`. The lambda function is provided as an option, particularly useful when dealing with functions like `datetime.now().strftime("%I:%M %p")`, where direct calling is not feasible.
+
+Now, let's incorporate our `clock` variable into a widget, such as a Label:
+
+```python
+from PotatoWidgets import Widget, Variable, PotatoLoop
+
+clock = Variable.Poll(1000, datetime.now)
+
+MyFirstWindow = Widget.Window(
+    props={
+        "at": {
+            "top": "20px",
+            "left": "20",
+            "right": 20},
+        "size": [0, "5%"],
+        "position": "left top right",
+    },
+    children=Widget.Label(clock)
+)
+
+
+PotatoLoop()
+```
+And with this done, your first top bar should look something like this.  
+
+![image](https://github.com/T0kyoB0y/PotatoWidgets/assets/119447307/80d817c8-e9a4-4eee-9106-6fa820063ec0)
