@@ -1,5 +1,3 @@
-# Installation  
-
 To install PotatoWidgets, utilize the following pip command, similar to installing any other Python library. Note that, at present, the project is not accessible through any distribution repository:
 
 ```bash
