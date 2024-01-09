@@ -54,6 +54,7 @@ MyFirstWindow = Widget.Window(
     children=Widget.Label(clock)
 )
 
+MyFirstWindow.open()
 
 PotatoLoop()
 ```  
