@@ -1,4 +1,3 @@
-## Basic Example  
 
 The basic syntax for defining a Widget.Window is as follows:
 
