@@ -1,3 +1,3 @@
-- [Home](./Home)
-- [Installation](./Installation)
-- [Basic Example](./Basic-Example)
+* [Home](./Home)
+* [Installation](./Installation)
+* [Basic Example](./Basic-Example)
