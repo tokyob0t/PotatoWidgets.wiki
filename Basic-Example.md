@@ -5,13 +5,13 @@ The basic syntax for defining a Widget.Window is as follows:
 from PotatoWidgets import Widget
 
 MyFirstWindow = Widget.Window({
-    "at": {
-        "top": "20px",
-        "left": "20",
-        "right": 20},       # You can use any
-    "size": [0, "5%"],      # even %
-    "position": "left top right",
-})
+    at={
+      "top": "20px",
+      "left": "20",
+      "right": 20},      # You can use any
+    size=[0, "5%"],      # even %
+    position="left top right"
+)
 ```  
 
 To create a dynamic variable, the Variable module is used. In the following example with the datetime module:
@@ -42,14 +42,12 @@ from PotatoWidgets import Widget, Variable, PotatoLoop
 clock = Variable.Poll(1000, datetime.now)
 
 MyFirstWindow = Widget.Window(
-    props={
-        "at": {
-            "top": "20px",
-            "left": "20",
-            "right": 20},
-        "size": [0, "5%"],
-        "position": "left top right",
-    },
+    at={
+       "top": "20px",
+       "left": "20",
+       "right": 20},
+    size=[0, "5%"],
+    position="left top right",
     children=Widget.Label(clock)
 )
 
