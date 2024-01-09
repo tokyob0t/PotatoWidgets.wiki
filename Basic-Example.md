@@ -58,7 +58,7 @@ MyFirstWindow = Widget.Window(
 PotatoLoop()
 ```  
   
-> 💡 NOTE
+> 💡 NOTE  
 > By default, when a parameter is passed to any `Widget`, it will check if it is an instance of `Poll`, `Listener`, or `Variable`.
 > If it is, it will connect to the variable. When the variable undergoes a change, the attribute to which the variable is assigned will also change simultaneously with the variable.  
   
