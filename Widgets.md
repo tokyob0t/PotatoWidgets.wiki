@@ -28,6 +28,18 @@ Also, listed below are some common `methods` for every widget that inherits from
 | set_valign| `str`                | Sets the vertical alignment of the widget using the same logic as the constructor. |
 | set_active| `boolean`                | Sets the widget's active state using the same logic as the constructor. |  
 
+
+## Bind Method
+`bind()` is a special method for connecting a variable to a callback function. It is commonly used for responding to changes in the internal value of a `Variable`, `Listener`, or `Poll`. While using the `bind` method, it's essential to understand its behavior, especially when working with lambda expressions.
+
+When using a lambda expression as the callback, the `bind` method ensures proper handling of the callback function with different argument counts:
+
+- If the lambda expression has one argument, and "self" is present in the argument names, it connects the variable to a lambda function, which then calls the callback with `self`.
+- If the lambda expression has one argument without "self," it connects the variable to a lambda function that calls the callback with the output value.
+- If the lambda expression has two arguments, it connects the variable to a lambda function that calls the callback with both `self` and the output value.
+
+
+
 <br>
 <br>  
 
