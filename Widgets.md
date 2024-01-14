@@ -29,7 +29,6 @@ Also, listed below are some common `methods` for every widget that inherits from
 | set_active| `boolean`                | Sets the widget's active state using the same logic as the constructor. |  
 
 <br>
-<br>
 <br>  
 
 
@@ -72,7 +71,6 @@ MyFirstWindow.open()
 ```
 
 <br>
-<br>
 <br>  
 
 ## Box
@@ -112,7 +110,6 @@ MyFirstBox = Widget.Box(
 ```
 
 <br>
-<br>
 <br>  
 
 ## Label
@@ -150,9 +147,3 @@ MyFirstLabel = Widget.Label(
 )
 
 ```
-
-
-<br>
-<br>
-<br>  
-
