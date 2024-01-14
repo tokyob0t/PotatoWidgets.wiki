@@ -2,3 +2,6 @@
 * [Installation](./Installation)
 * [Basic Example](./Basic-Example)
 * [Widgets](./Widgets)
+  * [Window](./Widgets#window)
+  * [Box](./Widgets#box)
+  * [Label](./Widgets#label)
