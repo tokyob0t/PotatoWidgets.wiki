@@ -29,7 +29,7 @@ Also, listed below are some common `methods` for every widget that inherits from
 | set_active| `boolean`                | Sets the widget's active state using the same logic as the constructor. |  
 
 
-## Bind Method
+### Bind Method
 `bind()` is a special method for connecting a variable to a callback function. It is commonly used for responding to changes in the internal value of a `Variable`, `Listener`, or `Poll`. While using the `bind` method, it's essential to understand its behavior, especially when working with lambda expressions.
 
 When using a lambda expression as the callback, the `bind` method ensures proper handling of the callback function with different argument counts:
