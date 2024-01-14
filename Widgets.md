@@ -97,6 +97,7 @@ MyFirstWindow.open()
 
 ### Example  
 ```python
+
 MyFirstBox = Widget.Box(
     orientation="v",
     valign="center",
@@ -107,6 +108,13 @@ MyFirstBox = Widget.Box(
         Widget.Label("C")
     ]
 )
+
+MySecondBox = Widget.Box([
+    Widget.Label("1"),
+    Widget.Label("2"),
+    Widget.Label("3")
+]) 
+
 ```
 
 <br>
@@ -145,5 +153,7 @@ MyFirstLabel = Widget.Label(
     maxchars=5,
     classname="myfirstlabelwithclass anotherclass anotheranotherclass"
 )
+
+MySecondLabel = Widget.Label("Hi, im another label!!!")
 
 ```
