@@ -12,7 +12,7 @@ This section explains the parameters that apply to most widgets when a class is 
 | vexpand    | `boolean`       | False         | If the widget should take all the **Vertical** space available |
 | active     | `boolean`       | True          | Defines whether the widget can be interacted with | 
 | visible    | `boolean`       | True          | Defines if the widget is visible | 
-| classname  | `str`           | None          | It's the class with which the widget will be referenced in CSS/SCSS |
+| classname | `str` | None | The class used to reference the widget in CSS/SCSS. To assign multiple classes, separate them with spaces. |
 | size       | `int[]` or `int`| [0, 0]        | `[Horizontal, Vertical]` size of the widget. If you want it to occupy more space, declare it here. You can pass either a single `int` (assumed for both width and height) or a list `[int, int]`. |
 | attributes | `function`      | None          | Function to apply attributes to the widget, taking `self` as an argument. If `attributes` is provided, it calls `attributes(self)`, otherwise, it is set to `None`.  
 
@@ -146,7 +146,7 @@ MyFirstLabel = Widget.Label(
     yalign=0.5,
     xalign=0.5,
     maxchars=5,
-    classname="myfirstlabelwithclass"
+    classname="myfirstlabelwithclass anotherclass anotheranotherclass"
 )
 
 ```
