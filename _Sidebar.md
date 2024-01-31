@@ -9,3 +9,4 @@
   * [Window](./Widgets#window)
   * [Box](./Widgets#box)
   * [Label](./Widgets#label)
+* [CLI](./PotatoCLI)
