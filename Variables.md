@@ -36,7 +36,7 @@ BogosBinted = Widget.Button(
 
 ## Poll  
   
-inherits from [Variable](./Variable)  
+inherits from [Variable](./Variables#variable)  
 
 ### Constructor  
 
