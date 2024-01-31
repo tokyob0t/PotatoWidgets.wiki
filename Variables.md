@@ -31,6 +31,9 @@ BogosBinted = Widget.Button(
 
 ```
 
+<br>  
+<br>  
+
 ## Poll  
   
 inherits from [Variable](./Variable)  
@@ -41,10 +44,7 @@ inherits from [Variable](./Variable)
 |---------------|-----------------|---------------|-------------|
 | interval |       `str` or `int`     |           |  Interval between iterations, it can be `"1s"`, `"2m"`, `"3h"` or `1000` for ms.|
 | callback |       `any`     |           |  The callback to exec between iterations.|
-| initial_value |       `any`     | `None`          |  The initial value of the variable can be of any type.|
-
-<br>  
-<br>  
+| initial_value |       `any`     | `None`          |  The initial value of the variable can be of any type.|  
 
 ### Methods  
 
