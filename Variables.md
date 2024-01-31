@@ -15,6 +15,6 @@ All variables inherit their attributes and methods from **Variable**. Unlike a r
 
 | Method    | Arguments Type         | Description |
 |-----------|------------------------|-------------|
-| set_value      | `new_value` |  Sets the internal value of the variable; when it changes, it emits a signal.  |
+| set_value      | `any` |  Sets the internal value of the variable; when it changes, it emits a signal.  |
 | get_value      |   |  Returns the internal value of the variable.  |
-| bind | `callback` | The `callback` argument must be callable. The `bind` method is used to connect to the variable. When the internal value of the variable changes, the callback is executed. By default, the new value is passed as an argument to the callback.| 
+| bind | `function` | The `function` argument must be callable. The `bind` method is used to connect to the variable. When the internal value of the variable changes, the callback is executed. By default, the new value is passed as an argument to the callback.| 
