@@ -53,8 +53,8 @@ Also, listed below are some common `methods` for every widget that inherits from
 |-----------|------------------------|-------------|
 | bind      | `variable`, `callback` | The `variable` parameter should receive an instance of `Variable`, `Listener`, or `Poll`. The `callback` is executed when the variable emits a signal (when the internal value changes). By default, the new value is passed as an argument to the callback. |
 | open      | `int`                  | Opens the window. If an integer is provided, the window is opened for a specified duration (in ms). If not provided, the window remains open. |
-| close     | None                   | Closes the window. |
-| toggle    | None                   | Toggles the window state. Closes the window if it's open, and opens it if it's closed. | 
+| close     |                        | Closes the window. |
+| toggle    |                        | Toggles the window state. Closes the window if it's open, and opens it if it's closed. | 
 
 ### Example  
 
