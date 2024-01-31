@@ -50,7 +50,7 @@ inherits from [Variable](./Variable)
 
 | Method    | Arguments Type         | Description |
 |-----------|------------------------|-------------|
-| set_value      | `any` |  Sets the internal value of the variable; when it changes, it emits a signal.  |
+| start_poll|  |  Sets the internal value of the variable; when it changes, it emits a signal.  |
 | get_value      |   |  Returns the internal value of the variable.  |
 | bind | `function` | The `function` argument must be callable. The `bind` method is used to connect to the variable. When the internal value of the variable changes, the callback is executed. By default, the new value is passed as an argument to the callback.| 
 
@@ -58,8 +58,13 @@ inherits from [Variable](./Variable)
 ```py
 from datetime import datetime
 
-clock = Poll(1000, lambda: datetime.now())
+## int for ms, str to convert to ms
+# clock = Poll("1s", lambda: datetime.now())
+clock = Poll(1000, datetime.now)
 
 labelclock = Widget.Label(clock)
-labelclock = Widget.Label(clock)
+
+## Both works
+# labelclock = Widget.Label(Poll(1000, lambda: datetime.now()))
+
 ```
