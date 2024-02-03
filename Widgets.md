@@ -133,14 +133,14 @@ MySecondBox = Widget.Box([
 | xalign       | `float`         | 0.5           | Horizontal alignment of the label. Valid values are between 0.0 (left) and 1.0 (right). |
 | angle        | `float`         | 0.0           | Rotation angle of the label in degrees. |
 | maxchars     | `int`           | None          | Maximum width of the label in characters. |
-| wrap         | `boolean`       | False         | If `True`, the label will wrap its text. |
+| wrap         | `boolean`       | False         | Makes it break lines if text exceeds the parent widget’s size. |
 
 ### Methods  
 
 | Method       | Arguments Type         | Description |
 |--------------|------------------------|-------------|
 | set_text     | `any`                  | Sets the text content of the label. |
-| set_wrap     | `boolean`              | Makes it break lines if text exceeds the parent widget’s size.|
+| set_wrap     | `boolean`              | If `True`, the label will wrap its text.|
 
 ### Example  
 
