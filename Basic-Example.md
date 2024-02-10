@@ -17,17 +17,17 @@ MyFirstWindow = Widget.Window({
 To create a dynamic variable, the Variable module is used. In the following example with the datetime module:
 
 ```python
-from PotatoWidgets import Variable
+from PotatoWidgets import Poll
 from datetime import datetime
 
 ## Using a function directly
-clock = Variable.Poll(1000, datetime.now)
+clock = Poll(1000, datetime.now)
 
 ## Alternatively, using a lambda function
-# clock = Variable.Poll(1000, lambda: datetime.now())
+# clock = Poll(1000, lambda: datetime.now())
 
 ## Or, in a formatted way
-# clock = Variable.Poll("1m", lambda: datetime.now().strftime("%I:%M %p"))
+# clock = Poll("1m", lambda: datetime.now().strftime("%I:%M %p"))
 
 
 ```
@@ -37,9 +37,9 @@ In this instance, `Variable.Poll` establishes a dynamic variable (`clock`) that 
 Now, let's incorporate our `clock` variable into a widget, such as a Label:
 
 ```python
-from PotatoWidgets import Widget, Variable, PotatoLoop
+from PotatoWidgets import Widget, PotatoLoop, Poll
 
-clock = Variable.Poll(1000, datetime.now)
+clock = Poll(1000, datetime.now)
 
 MyFirstWindow = Widget.Window(
     at={
@@ -55,8 +55,7 @@ MyFirstWindow.open()
 
 PotatoLoop()
 ```  
-  
-> 💡 NOTE  
+> [!NOTE]  
 > By default, when a parameter is passed to any `Widget`, it will check if it is an instance of `Poll`, `Listener`, or `Variable`.
 > If it is, it will connect to the variable. When the variable undergoes a change, the attribute to which the variable is assigned will also change simultaneously with the variable.  
   
