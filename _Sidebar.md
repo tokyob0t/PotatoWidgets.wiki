@@ -1,6 +1,6 @@
 * [Home](./Home)
 * [Installation](./Installation)
-* [Basic Example](./Basic-Example)
+* [Examples](./Examples)
 * [Variables](./Variables)
   * [Variable](./Variables#variable)
   * [Poll](./Variables#poll)
