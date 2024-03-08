@@ -1,6 +1,5 @@
 * [Home](./Home)
 * [Installation](./Installation)
-
 * [Variables](./Variables)
   * [Variable](./Variables#variable)
   * [Poll](./Variables#poll)
