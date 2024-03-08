@@ -1,6 +1,6 @@
 * [Home](./Home)
 * [Installation](./Installation)
-* [Examples](./Examples)
+
 * [Variables](./Variables)
   * [Variable](./Variables#variable)
   * [Poll](./Variables#poll)
@@ -12,4 +12,5 @@
 * [Services](./Services)
   * [Notifications](./Services#notifications)
   * [Battery](./Services#battery)
+  * [Examples](./Services#Examples)
 * [CLI](./PotatoCLI)
