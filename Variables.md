@@ -5,7 +5,7 @@ All variables inherit their attributes and methods from **Variable**. See below 
   
 inherits from [GObject.Object](https://lazka.github.io/pgi-docs/#GObject-2.0/classes/Object.html)  
 
-#### Unlike a regular variable, a variable that inherits from `gobject.object` is an object that emits a signal when its internal value changes. This allows for the use of dynamic content within widgets.
+#### Unlike a regular variable, a variable that inherits from `GObject.Object` is an object that emits a signal when its internal value changes. This allows for the use of dynamic content within widgets.
 
 ### Constructor  
 
