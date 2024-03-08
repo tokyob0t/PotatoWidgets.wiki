@@ -12,5 +12,4 @@
 * [Services](./Services)
   * [Notifications](./Services#notifications)
   * [Battery](./Services#battery)
-
 * [CLI](./PotatoCLI)
