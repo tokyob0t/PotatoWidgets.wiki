@@ -1,5 +1,3 @@
-## Examples
-
 <div align="center">
   <a href="https://github.com/T0kyoB0y/PotatoWidgets/tree/main/examples/BatteryModule" target="_blank">Battery Module</a>
   <br>
