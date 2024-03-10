@@ -234,3 +234,99 @@ MyButtonWithSubmenu = Widget.Button(
 )
 
 ```
+<br>  
+<br>  
+  
+## Menu  
+
+**Widget.Menu** inherits from [Gtk.Menu](https://lazka.github.io/pgi-docs/Gtk-3.0/classes/Menu.html) and implements **BasicProps**.
+
+### Constructor Parameters  
+
+| Parameter    | Expected Value  | Default Value | Description |
+|--------------|-----------------|---------------|-------------|
+| children     |`Widget.MenuItem[]`| None          | The childrens inside this container. |
+
+
+### Example  
+
+```python
+
+MyMenu = Widget.Menu(
+    [
+        Widget.MenuItem(Widget.Label(f"Button with text: {i}"))
+        for i in ["A", "B", "C", "D", "E"]
+    ]
+)
+
+
+MySecondMenu = Widget.Menu(
+    [
+        Widget.MenuItem(Widget.Label(f"Button with text: A")),
+        Widget.MenuItem(Widget.Label(f"Button with text: B")),
+        Widget.MenuItem(Widget.Label(f"Button with text: C")),
+        Widget.MenuItem(Widget.Label(f"Button with text: D")),
+        Widget.MenuItem(Widget.Label(f"Button with text: E")),
+    ]
+)
+
+
+```
+
+<br>  
+<br>  
+
+## MenuItem  
+
+**Widget.MenuItem** inherits from [Gtk.MenuItem](https://lazka.github.io/pgi-docs/Gtk-3.0/classes/MenuItem.html) and implements **BasicProps**.
+
+### Constructor Parameters  
+
+| Parameter    | Expected Value  | Default Value | Description |
+|--------------|-----------------|---------------|-------------|
+| children     |   `Gtk.Widget`  |               | The children inside this MenuItem. |
+| submenu      |   `Gtk.Menu`    | None          | The menu item’s submenu |
+| onactivate   |  `Callable`     | None          | The callback called when a `::activate` signal is emitted. 
+
+### Example  
+
+```python
+
+MyMenu = Widget.Menu(
+    [
+        # Item 1
+        Widget.MenuItem(Widget.Label("Helo, im just a menuitem")),
+        # Item 2
+        Widget.MenuItem(
+            Widget.Label("im a menuitem with an action"),
+            onactivate=lambda: print("pressed"),
+        ),
+        # Item 3
+        Widget.MenuItem(
+            Widget.Label("im a menuitem with a submenu"),
+            submenu=Widget.Menu(
+                [
+                    Widget.MenuItem(Widget.Label("submenuitem 1")),
+                    Widget.MenuItem(Widget.Label("submenuitem 2")),
+                    Widget.MenuItem(Widget.Label("submenuitem 3")),
+                ]
+            ),
+        ),
+    ]
+)
+
+MyButton = Widget.Button(
+    children=Widget.Label("click me"),
+    primaryrelease=lambda event: MyMenu.popup_at_pointer(event),
+)
+
+MyEventBox = Widget.EventBox(
+    children=Widget.Label("click me too"),
+    secondaryrelease=lambda event: MyMenu.popup_at_pointer(event),
+)
+
+
+```
+
+<br>  
+<br>  
