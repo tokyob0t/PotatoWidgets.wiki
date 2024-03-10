@@ -129,6 +129,7 @@ MySecondBox = Widget.Box([
 | start      | `Gtk.Widget`    | None          | Defines the Widget that will be at the start |
 | center     | `Gtk.Widget`    | None          |  |
 | end        | `Gtk.Widget`    | None          |  |
+| orientation| `str`           | "h"           | Orientation of the box. Valid values are `"h"`, `"horizontal"`, `1`, `True` for horizontal, and `"v"`, `"vertical"`, `0`, `False` for vertical. |
 
 ### Example  
 ```python
