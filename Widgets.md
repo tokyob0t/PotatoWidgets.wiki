@@ -373,5 +373,45 @@ MyRevealer = Widget.Revealer(
     children=Widget.Box([Widget.Label("If you are seeing this, you're a hacker")]),
 )
 
+```
+
+<br>  
+<br>  
+
+## Icon  
+
+**Widget.Icon** inherits from [Gtk.Image](https://lazka.github.io/pgi-docs/Gtk-3.0/classes/Image.html) and implements **BasicProps**.
+
+
+### Constructor Parameters  
+
+| Parameter    | Expected Value  | Default Value | Description |
+|--------------|-----------------|---------------|-------------|
+| icon         |   `str`         | "face-monkey-symbolic"       | The icon's name |
+| size         |   `int`         | 20          | The icon's pixel size |
+
+### Methods  
+
+| Method       | Arguments Type         | Description |
+|--------------|------------------------|-------------|
+| set_icon     | `str`                  | Sets the new icon to use |
+| set_size     | `int`                  | Sets the pixel size of the icon |
+
+
+> [!TIP]
+> Browse icons using the `gtk3-icon-browser`
+
+
+```python
+
+Monki = Widget.Icon("face-monkey", 60)
+
+# Dynamic Icon
+BatteryIcon = Widget.Icon(
+    icon=BatteryService().bind("icon-name", initial_value="battery-missing-symbolic"),
+    size=30,
+)
+
 
 ```
+
