@@ -118,6 +118,42 @@ MySecondBox = Widget.Box([
 <br>
 <br>  
 
+## CenterBox
+
+**Widget.CenterBox** inherits from [Widget.Box](./Widgets#box).
+
+### Constructor Parameters  
+
+| Parameter  | Value Expected  | Default Value | Description |
+|------------|-----------------|---------------|-------------|
+| start      | `Gtk.Widget`    | None          | Defines the Widget that will be at the start |
+| center     | `Gtk.Widget`    | None          |  |
+| end        | `Gtk.Widget`    | None          |  |
+
+### Example  
+```python
+
+MyTopbar = Widget.CenterBox(
+    start=Widget.Label("Start"),
+    center=Widget.Box(
+        [
+            Widget.Label("C"),
+            Widget.Label("E"),
+            Widget.Label("N"),
+            Widget.Label("T"),
+            Widget.Label("E"),
+            Widget.Label("R"),
+        ]
+    ),
+    end=Widget.Label("End"),
+)
+
+
+```
+
+<br>
+<br>
+
 ## Label
 
 **Widget.Label** inherits from [Gtk.Label](https://lazka.github.io/pgi-docs/Gtk-3.0/classes/Label.html) and implements **BasicProps**.
@@ -172,8 +208,8 @@ MySecondLabel = Widget.Label("Hi, im another label!!!")
 | onmiddleclick| `Callable`      | None          | The callback called when a `::button-press-event` signal is emitted and the click is from mouse scroll. |
 | onhover      | `Callable`      | None          | The callback called when a `::enter-notify-event` signal is emitted. |
 | onhoverlost  | `Callable`      | None          | The callback called when a `::leave-notify-event` signal is emitted. |
-| primaryhold  | `Callable`      | None          |  |
-| primaryrelease| `Callable`     | None          |  |
+| primaryhold  | `Callable`      | None          | The callback called when a `::button-press-event` signal is emitted. |
+| primaryrelease| `Callable`     | None          | The callback called when a `::button-release-event` signal is emitted. |
 | secondaryhold| `Callable`      | None          |  |
 | secondaryrelease| `Callable`    | None         |  |
 
