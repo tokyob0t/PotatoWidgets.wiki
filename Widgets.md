@@ -84,7 +84,6 @@ MyFirstWindow.open()
 | orientation| `str`           | "h"           | Orientation of the box. Valid values are `"h"`, `"horizontal"`, `1`, `True` for horizontal, and `"v"`, `"vertical"`, `0`, `False` for vertical. |
 | spacing    | `int`           | 0             | Spacing between children in the box. |
 | homogeneous| `boolean`       | False         | If `True`, all children are allocated the same amount of space. |
-| attributes | `function`      | None          | Function to apply additional attributes to the box, taking `self` as an argument. If `attributes` is provided, it calls `attributes(self)`, otherwise, it is set to `None`. |
 
 ### Methods  
 
@@ -175,7 +174,7 @@ MyTopbar = Widget.CenterBox(
 | Method       | Arguments Type         | Description |
 |--------------|------------------------|-------------|
 | set_text     | `any`                  | Sets the text content of the label. |
-| set_wrap     | `boolean`              | If `True`, the label will wrap its text.|
+| set_wrap     | `boolean`              | If `True`, the label will wrap its text. |
 
 ### Example  
 
