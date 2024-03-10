@@ -51,7 +51,6 @@ Also, listed below are some common `methods` for every widget that inherits from
 
 | Method    | Arguments Type         | Description |
 |-----------|------------------------|-------------|
-| bind      | `variable`, `callback` | The `variable` parameter should receive an instance of `Variable`, `Listener`, or `Poll`. The `callback` is executed when the variable emits a signal (when the internal value changes). By default, the new value is passed as an argument to the callback. |
 | open      | `int`                  | Opens the window. If an integer is provided, the window is opened for a specified duration (in ms). If not provided, the window remains open. |
 | close     |                        | Closes the window. |
 | toggle    |                        | Toggles the window state. Closes the window if it's open, and opens it if it's closed. | 
@@ -91,7 +90,6 @@ MyFirstWindow.open()
 
 | Method         | Arguments Type         | Description |
 |----------------|------------------------|-------------|
-| bind           | `variable`, `callback` | The `variable` parameter should receive an instance of `Variable`, `Listener`, or `Poll`. The `callback` is executed when the variable emits a signal (when the internal value changes). By default, the new value is passed as an argument to the callback. |
 | set_orientation| `str`                  | Sets the orientation of the box. Valid values are `"h"`, `"horizontal"`, `1`, `True` for horizontal, and `"v"`, `"vertical"`, `0`, `False` for vertical. |
 | set_children   | `list`                 | Sets the list of child widgets for the box. Existing children not in the new list are removed. |  
 
@@ -155,5 +153,48 @@ MyFirstLabel = Widget.Label(
 )
 
 MySecondLabel = Widget.Label("Hi, im another label!!!")
+
+```
+
+<br>  
+<br>  
+  
+## Button  
+
+**Widget.Button** inherits from [Gtk.Button](https://lazka.github.io/pgi-docs/Gtk-3.0/classes/Button.html) and implements **BasicProps**.
+
+### Constructor Parameters  
+
+| Parameter    | Expected Value  | Default Value | Description |
+|--------------|-----------------|---------------|-------------|
+| children     | `Gtk.Widget`    | None          | The children inside this button. |
+| onclick      | `Callable`      | None          | The callback called when a `::clicked` signal is emitted. |
+| onmiddleclick| `Callable`      | None          | The callback called when a `::button-press-event` signal is emitted and the click is from mouse scroll. |
+| onhover      | `Callable`      | None          | The callback called when a `::enter-notify-event` signal is emitted. |
+| onhoverlost  | `Callable`      | None          | The callback called when a `::leave-notify-event` signal is emitted. |
+| primaryhold  | `Callable`      | None          |  |
+| primaryrelease| `Callable`     | None          |  |
+| secondaryhold| `Callable`      | None          |  |
+| secondaryrelease| `Callable`    | None         |  |
+
+
+> [!IMPORTANT]  
+> When passing a callback to an event, the system determines the number of expected arguments and extracts their names. If the callback expects two arguments (widget and event), both are passed. If it expects one argument, it checks for widget or event. If provided, the corresponding argument is passed; otherwise, only the event is passed. If the callback expects no arguments, it's executed without any arguments.  
+
+### Example  
+
+```python
+
+MyButtonWithSubmenu = Widget.Button(
+    children=Widget.Label("Click Me"),
+    onclick=lambda: print("Button Pressed"),  # the onclick signal, only returns widget
+    # onclick = lambda widget: do_something_with_this(widget)
+    primaryrelease=lambda event: Widget.Menu(
+        [Widget.MenuItem(Widget.Label(i)) for i in range(11)]
+    ).popup_at_pointer(
+        event
+    ),  # here the event is passed as an argument
+    secondaryrelease=lambda: print("Left Click Released"),  # here not
+)
 
 ```
