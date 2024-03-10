@@ -10,6 +10,8 @@
   * [CenterBox](./Widgets#centerbox)
   * [Label](./Widgets#label)
   * [Button](./Widgets#button)
+  * [Menu](./Widgets#menu)
+  * [MenuItem](./Widgets#menuitem)
 * [Services](./Services)
   * [Notifications](./Notifications)
   * [Battery](./Battery)
