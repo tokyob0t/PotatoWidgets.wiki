@@ -330,3 +330,48 @@ MyEventBox = Widget.EventBox(
 
 <br>  
 <br>  
+
+## Entry  
+
+**Widget.Entry** inherits from [Gtk.Entry](https://lazka.github.io/pgi-docs/Gtk-3.0/classes/Entry.html) and implements **BasicProps**.
+
+
+### Constructor Parameters  
+
+| Parameter    | Expected Value  | Default Value | Description |
+|--------------|-----------------|---------------|-------------|
+| placeholder  |   `Any`         | ""            | Show text in the entry when it’s empty and unfocused. |
+| onchange     | `Callable`      | None          | The callback called when the entry's text changes, passing the text as an argument |
+| onenter      | `Callable`      | None          | Similar to the above, but triggered when the Enter key is pressed. | 
+
+### Methods  
+
+| Method       | Arguments Type         | Description |
+|--------------|------------------------|-------------|
+| set_placeholder_text     | `Any`      | Sets text to be displayed when it is empty and unfocused. |
+| set_text     | `Any`                  | Sets the text in the widget to the given value. |
+
+
+
+### Example  
+
+```python
+MyVar = Variable("")
+SECRETS = "a very specific text"
+
+MyEntry = Widget.Entry(
+    onchange=MyVar.set_value,
+    onenter=lambda text: print(
+        "omg you're a hacker" if text == SECRETS else "try again"
+    ),
+)
+
+MyRevealer = Widget.Revealer(
+    attributes=lambda self: self.bind(
+        MyVar, lambda value: self.set_revealed(value == SECRETS)
+    ),
+    children=Widget.Box([Widget.Label("If you are seeing this, you're a hacker")]),
+)
+
+
+```
