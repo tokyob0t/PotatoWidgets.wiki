@@ -1,6 +1,5 @@
 * [Home](./Home)
 * [Get Started](./GetStarted)
-* [Installation](./Installation)
 * [Variables](./Variables)
   * [Variable](./Variables#variable)
   * [Poll](./Variables#poll)
