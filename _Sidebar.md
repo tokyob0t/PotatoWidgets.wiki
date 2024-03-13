@@ -1,5 +1,5 @@
 * [Home](./Home)
-* [Get Started](./GetStarted)
+* [Get Started](./Get-Started)
 * [Variables](./Variables)
   * [Variable](./Variables#variable)
   * [Poll](./Variables#poll)
