@@ -9,8 +9,48 @@ pip install git+https://github.com/T0kyoB0y/PotatoWidgets.git
 
 ## Configuring
 
+Default File structure:
 
-After installation, you can begin using it by incorporating the following code:
+```
+~/.config/potato/
+├── __init__.py
+└── __main__.py
+```
+
+##### ~/.config/potato/\_\_main\_\_.py
+```python
+from PotatoWidgets import PotatoLoop, DIR_CONFIG_POTATO
+
+if __name__ == "__main__":
+    PotatoLoop()
+```
+
+
+Or you can use a custom file structure for different window managers, for example i use bspwm alongside Hyprland (since i have to test potato on x11 and wayland)
+
+```
+~/.config/potato/
+├── Hyprland/
+│   ├── __init__.py
+│   └── __main__.py
+└── bspwm/
+    ├── __init__.py
+    └── __main__.py
+```  
+  
+##### ~/.config/potato/Hyprland/\_\_main\_\_.py
+```python
+from PotatoWidgets import PotatoLoop, DIR_CONFIG_POTATO
+
+if __name__ == "__main__":
+    PotatoLoop(f"{DIR_CONFIG_POTATO}/Hyprland") # since the current dir is this
+ 
+```
+
+
+
+
+
 
 
 The basic syntax for defining a Widget.Window is as follows:
