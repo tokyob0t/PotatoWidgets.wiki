@@ -14,7 +14,8 @@ Default File structure:
 ```
 ~/.config/potato/
 ├── __init__.py
-└── __main__.py
+├── __main__.py
+└── style.scss
 ```
 
 ##### ~/.config/potato/\_\_main\_\_.py
@@ -32,10 +33,12 @@ Or you can use a custom file structure for different window managers, for exampl
 ~/.config/potato/
 ├── Hyprland/
 │   ├── __init__.py
-│   └── __main__.py
+│   ├── __main__.py
+│   └── style.scss
 └── bspwm/
     ├── __init__.py
     └── __main__.py
+    └── style.scss
 ```  
   
 ##### ~/.config/potato/Hyprland/\_\_main\_\_.py
