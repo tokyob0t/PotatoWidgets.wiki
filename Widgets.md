@@ -234,6 +234,9 @@ MyButtonWithSubmenu = Widget.Button(
 )
 
 ```
+> [!TIP]
+> Interested in button events? Take a look at the [events](https://lazka.github.io/pgi-docs/Gdk-3.0/classes/EventButton.html#Gdk.EventButton) page, where the different types of events are explained ;)
+
 <br>  
 <br>  
   
