@@ -24,11 +24,11 @@ inherits from [GObject.Object](https://lazka.github.io/pgi-docs/#GObject-2.0/cla
 
 ### Example
 ```python
-my_first_variable = Variable(False)
+my_first_variable = Variable(0)
 
 bogos_binted = Widget.Button(
     children=Widget.Label(my_first_variable),
-    onclick=lambda: my_first_variable.set_value(not my_first_variable.get_value()),
+    onclick=lambda: my_first_variable.set_value(my_first_variable.value + 1)),
 )
 ```
 
@@ -82,13 +82,15 @@ inherits from [Variable](./Variables#variable)
 
 ### Example
 ```python
+from PotatoWidgets import Bash, Listener, Widget
+DeviceFolder = Bash.get_output("ls /sys/class/backlight").strip()
+
 def get_brightness():
     def get_value():
         return int(
-            subprocess.getoutput("brightnessctl | grep Current | awk '{print $4}'")
-            .replace("(", "")
-            .replace(")", "")
-            .replace("%", "")
+            Bash.get_output(
+                """bash -c "brightnessctl | grep Current | awk '{print $4}'" """
+            ).strip("(%)\n")
         )
 
     with subprocess.Popen(
@@ -97,7 +99,7 @@ def get_brightness():
             "-m",
             "-e",
             "modify",
-            f"/sys/class/backlight/{subprocess.getoutput('ls /sys/class/backlight/')}/brightness",
+            f"/sys/class/backlight/{DeviceFolder}/brightness",
         ],
         stdout=subprocess.PIPE,
         stderr=subprocess.DEVNULL,
