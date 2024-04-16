@@ -83,14 +83,15 @@ inherits from [Variable](./Variables#variable)
 ### Example
 ```python
 from PotatoWidgets import Bash, Listener, Widget
-DeviceFolder = Bash.get_output("ls /sys/class/backlight").strip()
+DeviceFolder = Bash.get_output("ls -1 /sys/class/backlight", list)[0]
 
 def get_brightness():
     def get_value():
         return int(
             Bash.get_output(
-                """bash -c "brightnessctl | grep Current | awk '{print $4}'" """
-            ).strip("(%)\n")
+                """brightnessctl | grep Current | awk '{print $4}' | sed 's/[(%)]//g' """,
+                int
+            )
         )
 
     with subprocess.Popen(
