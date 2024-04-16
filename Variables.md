@@ -87,12 +87,10 @@ DeviceFolder = Bash.get_output("ls -1 /sys/class/backlight", list)[0]
 
 def get_brightness():
     def get_value():
-        return int(
-            Bash.get_output(
+        return Bash.get_output(
                 """brightnessctl | grep Current | awk '{print $4}' | sed 's/[(%)]//g' """,
                 int
             )
-        )
 
     with subprocess.Popen(
         [
