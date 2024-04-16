@@ -23,5 +23,6 @@
 * [Services](./Services)
   * [Notifications](./Notifications)
   * [Battery](./Battery)
+  * [Bash](./Bash)
 * [Examples](./Examples)
 * [CLI](./PotatoCLI)
