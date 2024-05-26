@@ -66,6 +66,10 @@ label_clock = Widget.Label(clock)
 <br>  
 <br>  
 
+> [!IMPORTANT]  
+> Currently, I have implemented a solution to avoid the use of the Listener Variable,
+> please see examples of recently implemented methods, however, you are free to use it if you like.
+
 ## Listener  
 inherits from [Variable](./Variables#variable)
 
