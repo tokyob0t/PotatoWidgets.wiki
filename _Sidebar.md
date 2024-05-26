@@ -26,3 +26,4 @@
   * [Bash](./Bash)
 * [Examples](./Examples)
 * [CLI](./PotatoCLI)
+* [Usage with Libraries](./otherLibraries)
