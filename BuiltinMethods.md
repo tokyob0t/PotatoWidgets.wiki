@@ -238,7 +238,7 @@ def myfunction_async():
 
 ```
 
-# make_async
+### make_async
 
 Decorator to execute a function in a separate thread without blocking the main thread
 
