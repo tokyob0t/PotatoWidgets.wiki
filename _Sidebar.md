@@ -2,6 +2,7 @@
 * [Get Started](./Get-Started)
   * [Installation](./Get-Started#installation)
   * [Configuration](./Get-Started#configuration)
+* [Built-in Methods](./BuiltinMethods)
 * [Variables](./Variables)
   * [Variable](./Variables#variable)
   * [Poll](./Variables#poll)
@@ -26,4 +27,3 @@
   * [Bash](./Bash)
 * [Examples](./Examples)
 * [CLI](./PotatoCLI)
-* [Usage with Libraries](./otherLibraries)
